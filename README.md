@@ -63,13 +63,13 @@ The testbench checks state transitions, counting accuracy, and boundary conditio
 
 A MATLAB simulation checks the occupancy model and expected counting behavior. It provides an additional way to examine state transitions and capacity boundaries.
 
-![MATLAB verification results](https://drive.google.com/file/d/1EllB5a6gZhIyhaP2hhqhOUhe4nwPFOUY/view?usp=sharing)
+[MATLAB verification results](https://drive.google.com/file/d/1EllB5a6gZhIyhaP2hhqhOUhe4nwPFOUY/view?usp=sharing)
 
 ## Hardware Demonstration
 
 The design was implemented on a Basys 3 FPGA to demonstrate occupancy tracking, display operation, and entry/exit indications.
 
-![Basys 3 hardware demonstration](https://drive.google.com/file/d/1wxYVrx20BNLcMgK1y5NGPLCAQrgkcIuU/view?usp=sharing)
+[Basys 3 hardware demonstration](https://drive.google.com/file/d/1wxYVrx20BNLcMgK1y5NGPLCAQrgkcIuU/view?usp=sharing)
 
 ## Running the Project
 
